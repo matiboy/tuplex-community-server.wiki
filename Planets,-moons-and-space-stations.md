@@ -1,6 +1,6 @@
 # Nauvis - Our home
 
-
+[[https://github.com/matiboy/tuplex-community-server/blob/main/assets/nauvis.png|alt=Nauvis]]
 
 # Calidus - Our sun, our space station
 
