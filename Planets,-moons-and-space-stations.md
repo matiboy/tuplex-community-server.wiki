@@ -1,6 +1,6 @@
 # Nauvis - Our home
 
-![Nauvis](https://ibb.co/KyWBQfj)
+
 
 # Calidus - Our sun, our space station
 
