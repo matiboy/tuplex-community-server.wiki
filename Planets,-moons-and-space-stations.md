@@ -6,15 +6,19 @@ We landed in the desert though further to the east there is green land and fores
 
 # Calidus - Our sun, our space station
 
+[[https://github.com/matiboy/tuplex-community-server/blob/main/assets/calidus.png|alt=Calidus]]
+
 # Grannus
 
-Water-less world where we mine Vulcanite, Holmium and Immersite
+Volcanic Water-less world where we mine Vulcanite, Holmium and Imersite. The planet is also rich in crude oil which is used to provide water.
+
+[[https://github.com/matiboy/tuplex-community-server/blob/main/assets/grannus.png|alt=Grannus]]
 
 # Lugh
 
 Iridite center
 
-
+[[https://github.com/matiboy/tuplex-community-server/blob/main/assets/lugh.png|alt=Lugh]]
 
 # Gardinia
 
