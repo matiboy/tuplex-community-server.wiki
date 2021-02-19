@@ -1,3 +1,5 @@
+*Note* this is only a supporting wiki/issues list; all discussions can be conducted on the [Tuplex discord server](https://discord.gg/FfGkUdjv)
+
 # The setup
 
 This current map is built around the Space Exploration and Krastorio 2 overhaul mods extending Factorio's late game considerably.
@@ -17,8 +19,6 @@ Find out more about the [planets, moons and space stations](https://github.com/m
 # A word from the Kaptain @Kmack413
 
 This will be a very, very long game (so bring plenty of coffee and cheese puffs)!
-
-First and foremost, this is only a supporting wiki/issues list; all discussions can be conducted on the [Tuplex discord server](https://discord.gg/FfGkUdjv)
 
 With these mods, players can build rockets and travel through space to other planets for resources not found in the vanilla Factorio world of Nauvis. Both mods add numerous items, buildings, and technologies to propel players into the unknown!
 
