@@ -16,10 +16,10 @@ With these mods, players can build rockets and travel through space to other pla
 
 You can find the server on the factorio public server listing. 
 
-Name: Tuplex Community Server K2+SE 
-Factorio Version : 1.1.25 
-Password can be found on Discord
-If needed, use the Direct IP connect option using 50.80.157.72:34197 as the IP. Let your mods and modsettings sync and you should be all set.
+- Name: Tuplex Community Server K2+SE 
+- Factorio Version : 1.1.25 
+- Password can be found on Discord
+- If needed, use the Direct IP connect option using 50.80.157.72:34197 as the IP. Let your mods and modsettings sync and you should be all set.
 
 In all seriousness, the real goal is to have fun... while being productive...and it's also very important to not let @Tuplex know this is happening.
 
