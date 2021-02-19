@@ -8,6 +8,10 @@ We landed in the desert though further to the east there is green land and fores
 
 [[https://github.com/matiboy/tuplex-community-server/blob/main/assets/calidus.png|alt=Calidus]]
 
+Orbiting around it, is the first and currently only space station, feeding off the nearby sun for high levels of power, and the leading development center of space science
+
+[[https://github.com/matiboy/tuplex-community-server/blob/main/assets/calidus-station.png|alt=Calidus Space Station]]
+
 # Grannus
 
 Volcanic Water-less world where we mine Vulcanite, Holmium and Imersite. The planet is also rich in crude oil which is used to provide water.
