@@ -1,8 +1,12 @@
-# Welcome to the Tuplex Community Server wiki!
+# The setup
 
 This current map is built around the Space Exploration and Krastorio 2 overhaul mods extending Factorio's late game considerably.
 
-Find out more about the planets, moons and space stations we have colonized.
+# Planets, moons and space stations
+
+Find out more about the [planets, moons and space stations](https://github.com/matiboy/tuplex-community-server/wiki/Planets,-moons-and-space-stations) we have colonized.
+
+# A word from the Kaptain @Kmack413
 
 This will be a very, very long game (so bring plenty of coffee and cheese puffs)!
 
