@@ -1,14 +1,14 @@
 # Nauvis - Our home
 
-We landed in the desert though further to the east there is green land and forest. This planet is packed with crude oil and uranium
+Desert in the initial area though further to the east there is green land and forest. This planet is packed with crude oil and uranium
 
 [[https://github.com/matiboy/tuplex-community-server/blob/main/assets/nauvis-map.jpg|alt=Nauvis Map]]
 
-# Calidus - Our sun, our space station
+# Calidus - Space station orbiting the sun
 
 [[https://github.com/matiboy/tuplex-community-server/blob/main/assets/calidus.png|alt=Calidus]]
 
-Orbiting around it, is the first and currently only space station, feeding off the nearby sun for high levels of power, and the leading development center of space science
+The first and currently only space station, feeding off the nearby sun for high levels of power, and the development center of space science
 
 [[https://github.com/matiboy/tuplex-community-server/blob/main/assets/calidus-station.png|alt=Calidus Space Station]]
 
